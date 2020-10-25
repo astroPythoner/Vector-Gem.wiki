@@ -1,5 +1,14 @@
 Welcome to the Vector Gem!
 
-Get Vector Gem in AppStore
+Download the Vector Gem app in the AppStore.
 
-Please use issues for support requests and bug reports.
+Data privacy regulations: [https://github.com/astroPythoner/Vector-Gem/wiki/Data-protection](https://github.com/astroPythoner/Vector-Gem/wiki/Data-protection)
+Support: [https://github.com/astroPythoner/Vector-Gem/wiki/Support-and-Handbook](https://github.com/astroPythoner/Vector-Gem/wiki/Support-and-Handbook)
+
+
+Deutsch (German):
+
+Lade dir die Vector Gem App im AppStore herunter.
+
+Datenschutzerklärung: [https://github.com/astroPythoner/Vector-Gem/wiki/Datenschutzerklärung](https://github.com/astroPythoner/Vector-Gem/wiki/Datenschutzerklärung)
+Support: [https://github.com/astroPythoner/Vector-Gem/wiki/Support-und-Benutzerhandbuch](https://github.com/astroPythoner/Vector-Gem/wiki/Support-und-Benutzerhandbuch)
