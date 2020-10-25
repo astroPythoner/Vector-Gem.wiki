@@ -6,6 +6,9 @@ Data privacy regulations: [https://github.com/astroPythoner/Vector-Gem/wiki/Data
 Support: [https://github.com/astroPythoner/Vector-Gem/wiki/Support-and-Handbook](https://github.com/astroPythoner/Vector-Gem/wiki/Support-and-Handbook)
 
 
+***
+
+
 Deutsch (German):
 
 Lade dir die Vector Gem App im AppStore herunter.
