@@ -1,4 +1,4 @@
-Welcome to the Vector Gem!
+Welcome to Vector Gem!
 
 Download the Vector Gem app in the AppStore.
 
