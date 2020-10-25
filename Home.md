@@ -2,7 +2,7 @@ Welcome to Vector Gem!
 
 Download the Vector Gem app in the AppStore.
 
-Data privacy regulations: [https://github.com/astroPythoner/Vector-Gem/wiki/Data-protection](https://github.com/astroPythoner/Vector-Gem/wiki/Data-protection)
+Data privacy regulations: [https://github.com/astroPythoner/Vector-Gem/wiki/Data-privacy-regulation](https://github.com/astroPythoner/Vector-Gem/wiki/Data-privacy-regulation)
 
 Support: [https://github.com/astroPythoner/Vector-Gem/wiki/Support-and-Handbook](https://github.com/astroPythoner/Vector-Gem/wiki/Support-and-Handbook)
 
