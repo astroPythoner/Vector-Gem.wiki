@@ -45,8 +45,11 @@ Wir können auf unserer Website Links und/oder Verbindungen zu Webseiten oder Di
 # Kontakt
 
 Bei Fragen dürfen Sie sich jederzeit an mich wenden:
+
 Fabian Langer
+
 fl.support [at] icloud.com
 
 Zuletzt aktualisiert am 26. Oktober 2020
+
 Fabian Langer, Wagnerstraße 6, 89155 Erbach, Deutschland
