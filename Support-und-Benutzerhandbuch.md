@@ -10,4 +10,3 @@ Wenn Sie Unterstützung oder Hilfe bei der Nutzung der App benötigen, können S
 Information zur Speicherung und Verwendung der Daten einer Supportanfrage finden Sie in der oben verlinkten Datenschutzerklärung
 
 fl.support [at] icloud.com
-
