@@ -9,30 +9,29 @@ Personenbezogene Daten und nicht personenbezogene Daten.
 Ich sammle in der App wissentlich keine personenbezogene Daten.
 
 ## Nicht-personenbezogenen Daten
-Wir sammeln und nutzen nicht-personenbezogene Daten, sog. Analyse-Daten, während der Nutzung unserer Apps:
+Ich sammele und nutze nicht-personenbezogene Daten, sog. Analyse-Daten, während der Nutzung der Apps:
 
-Gibt es Fehler in der App? Wo und wann treten sie auf? Wann stürzt die App ab?
-Wie oft nutzen die Nutzer die App?
+* Gibt es Fehler in der App? Wo und wann treten sie auf? Wann stürzt die App ab?
+* Wie oft nutzen die Nutzer die App?
 
 Diese Daten werden nicht weitergegeben und bleiben anonym.
-Ich erhalte diese Daten von dem App-Store und nur von Nutzern, die einer Weitergabe der Daten an Entwickler zugestimmt haben.
-
-Im Fall, dass sich ein Benutzer durch eine Support-Anfrage oder ein Feedback als Kind identifiziert, werde keine persönlichen Informationen eines solchen Benutzers gesammelt, gespeichert oder verwendet, und werden auf eine sichere Weise gelöscht.
+Ich erhalte diese Daten über die Standard Apple Mechanismen und nur von Nutzern, die einer Weitergabe der Daten an Entwickler zugestimmt haben.
 
 # Support
 
-Wenn Sie Unterstützung oder Hilfe bei der Nutzung der App benötigen, können Sie mir eine E-Mail schreiben. Wenn Sie eine Support-Anfrage stellen, erhalten wir Ihre E-Mail-Adresse und ggf andere personenbezogene sowie nicht-personenebezogene Informationen, die Sie im Zusammenhang mit Ihrer Support-Anfrage eingegeben haben (“Support Information”).
+Wenn Sie Unterstützung oder Hilfe bei der Nutzung der App benötigen, können Sie mir eine E-Mail schreiben. Wenn Sie eine Support-Anfrage stellen, erhalten ich Ihre E-Mail-Adresse und ggf andere personenbezogene sowie nicht-personenebezogene Informationen, die Sie im Zusammenhang mit Ihrer Support-Anfrage eingegeben haben (“Support Information”).
 Die Mails werden nach dem Beantworten der Anfrage gelöscht und keine Daten bleiben gespeichert.
+
+Im Fall, dass sich ein Benutzer durch eine Support-Anfrage oder ein Feedback als Kind identifiziert, werde keine persönlichen Informationen eines solchen Benutzers gesammelt, gespeichert oder verwendet, und werden auf eine sichere Weise gelöscht.
 
 # Weitergabe und Offenlegung von Daten
 
-Personenbezogenen Daten durch Ihre Support-Anfrage:Ich nutze diese Daten ausschließlich für die Bearbeitung Ihrer Support-Anfrage.
-
-Personenbezogenen Daten durch Ihre Analyse-Daten: Ich erhebe wissentlich keine personenbezogenen Daten in der App.
+- Personenbezogenen Daten durch Ihre Support-Anfrage: Ich nutze diese Daten ausschließlich für die Bearbeitung Ihrer Support-Anfrage.
+- Personenbezogenen Daten durch Ihre Analyse-Daten: Ich erhebe wissentlich keine personenbezogenen Daten in der App.
 
 Alle Daten werden intern wie extern niemals zu anderen Zwecken außer ihrer ursprünglich angedachten, wie hier beschrieben, genutzt.
-
-Wir vermieten oder verkaufen Ihre Daten nicht.
+Ich gebe Ihre Daten nicht an Dritte weiter.
+Ich vermiete oder verkaufe Ihre Daten nicht.
 
 # Cookies
 
@@ -40,7 +39,7 @@ Wenn Sie meine GitHub Seite besuchen, können Cookies an Ihren Computer gesendet
 
 # Links
 
-Wir können auf unserer Website Links und/oder Verbindungen zu Webseiten oder Dienstleistungen Dritter zur Verfügung stellen. Ich bin nicht für die Datenschutzbestimmung oder den Inhalt der Websites oder Produkte Dritter verantwortlich. Die Apps beinhaltet nur Links zu Inhalten auf dieser GitHub Seite, die ich zu verantworten habe und zu meinem Sponsor: RBS-Ulm.
+Wir können auf unserer Website Links und/oder Verbindungen zu Webseiten oder Dienstleistungen Dritter zur Verfügung stellen. Ich bin nicht für die Datenschutzbestimmung oder den Inhalt der Websites oder Produkte Dritter verantwortlich. Die App beinhaltet nur Links zu Inhalten auf dieser GitHub Seite, die ich zu verantworten habe und zu meinem Sponsor: RBS-Ulm.
 
 # Kontakt
 
