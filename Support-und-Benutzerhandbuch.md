@@ -1,4 +1,4 @@
-# Willkommen by Vector Gem!
+# Willkommen bei Vector Gem!
 
 Lade Vector Gem im AppStore runter.
 
