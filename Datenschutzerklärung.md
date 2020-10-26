@@ -6,7 +6,7 @@ Es werden zwei Arten von Daten unterschieden:
 Personenbezogene Daten und nicht personenbezogene Daten.
 
 ## Personenbezogener Daten
-In der App werden nicht wissentlich personenbezogene Daten gesammelt.
+Ich sammle in der App wissentlich keine personenbezogene Daten.
 
 ## Nicht-personenbezogenen Daten
 Wir sammeln und nutzen nicht-personenbezogene Daten, sog. Analyse-Daten, während der Nutzung unserer Apps:
