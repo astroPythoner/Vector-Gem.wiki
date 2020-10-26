@@ -1,5 +1,13 @@
-Willkommen by Vector Gem!
+# Willkommen by Vector Gem!
 
 Lade Vector Gem im AppStore runter.
 
-Benutze das issues-Feature im mich zu kontaktieren und Fragen zu stellen.
+## Datenschutzerklärung: 
+https://github.com/astroPythoner/Vector-Gem/wiki/Datenschutzerklärung
+
+## Support: 
+Wenn Sie Unterstützung oder Hilfe bei der Nutzung der App benötigen, können Sie mir eine E-Mail schreiben.
+Information zur Speicherung und Verwendung der Daten einer Supportanfrage finden Sie in der oben verlinkten Datenschutzerklärung
+
+fl.support [at] icloud.com
+
