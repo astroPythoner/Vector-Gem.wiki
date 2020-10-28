@@ -20,7 +20,7 @@ Your personal data is not shared with third parties. Your information is neither
 
 # Cookies
 
-When you visit my GitHub page, there could be cookies send to your computer that uniquely identify your browser. Most browsers allow you to disable cookies or set your browser to alert you when cookies are being sent to your computer.
+When you visit my GitHub page, there could be cookies send to your computer that uniquely identify your browser. Most browsers allow you to disable cookies or set your browser to alert you when cookies are being sent to your computer. The app itself does not use cookies.
 
 
 # Links
