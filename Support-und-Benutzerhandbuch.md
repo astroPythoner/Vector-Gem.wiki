@@ -2,6 +2,8 @@
 
 Lade Vector Gem im AppStore runter.
 
+https://apps.apple.com/us/app/vector-gem/id1537188969
+
 ## Datenschutzerklärung: 
 https://github.com/astroPythoner/Vector-Gem/wiki/Datenschutzerklärung
 
